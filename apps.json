@@ -1,0 +1,38 @@
+[
+  {
+    "name": "YouTube Pro",
+    "package": "com.google.android.youtube",
+    "version": 1,
+    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/YouTube_pro.apk"
+  },
+  {
+    "name": "Netflix",
+    "package": "com.netflix.mediaclient",
+    "version": 1,
+    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/Netflix_new.apk"
+  },
+  {
+    "name": "Google Maps",
+    "package": "com.google.android.apps.maps",
+    "version": 1,
+    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/uptodown-com.google.android.apps.maps.apk"
+  },
+  {
+    "name": "WhatsApp",
+    "package": "com.whatsapp",
+    "version": 1,
+    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/whatsapp_new.apk"
+  },
+  {
+    "name": "CX File Explorer",
+    "package": "com.cxinventor.file.explorer",
+    "version": 1,
+    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/cx-file-explorer-2-7-9.apk"
+  },
+  {
+    "name": "Back Button",
+    "package": "nu.nav.bar",
+    "version": 1,
+    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/BACKBUTTON.apk"
+  }
+]
