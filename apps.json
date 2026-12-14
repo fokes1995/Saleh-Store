@@ -34,5 +34,11 @@
     "package": "nu.nav.bar",
     "version": 1,
     "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/BACKBUTTON.apk"
+  },
+  {
+    "name": "MicroG",
+    "package": "com.mgoogle.android.gms",
+    "version": 1,
+    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/vanced.to_vanced_gms_microg_v0.3.13.2.250932.apk"
   }
 ]
