@@ -1,27 +1,15 @@
 [
   {
-    "name": "YouTube Pro",
-    "package": "com.google.android.youtube",
-    "version": 1,
-    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/YouTube_pro.apk"
-  },
-  {
-    "name": "Netflix",
-    "package": "com.netflix.mediaclient",
-    "version": 1,
-    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/Netflix_new.apk"
-  },
-  {
     "name": "Google Maps",
     "package": "com.google.android.apps.maps",
     "version": 1,
-    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/uptodown-com.google.android.apps.maps.apk"
+    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/Maps_saleh.apk"
   },
   {
     "name": "WhatsApp",
     "package": "com.whatsapp",
-    "version": "2.26.48.71",
-    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/whatsapp_new.apk"
+    "version": 2,
+    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/WhatsApp.apk"
   },
   {
     "name": "CX File Explorer",
@@ -40,5 +28,23 @@
     "package": "com.mgoogle.android.gms",
     "version": 999999999,
     "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/microg-7.6.1-icon-arm64-v8a.apk"
+  },
+  {
+    "name": "Google Chrome",
+    "package": "com.android.chrome",
+    "version": 1,
+    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/google-chrome-109-0-5414-117.apk"
+  },
+  {
+    "name": "Flat Equalizer",
+    "package": "com.jazibkhan.equalizer",
+    "version": 1,
+    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/FlatEqualizerv6.3.5.8.apk"
+  },
+  {
+    "name": "Drama Pro",
+    "package": "com.Livedrama.app",
+    "version": 28,
+    "url": "https://github.com/fokes1995/Saleh-Store/releases/download/v1.0/Drama_pro.apk"
   }
 ]
